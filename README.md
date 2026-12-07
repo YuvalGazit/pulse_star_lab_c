@@ -1,5 +1,5 @@
 # pulse_star_lab_c
-Data for the article "???"
+Data for the article "Estimating the Distance and Mean Density of BL Camelopardalis Using Differential Photometry"
 
 Attached is the data table we extracted from the CCD of the telescope, using AstroimageJ, and the python notebook we used to analyze said data for the article.
 
